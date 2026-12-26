@@ -8,6 +8,7 @@
 prompt-engineering/
 ├── skills/                    # 16 个 canonical skills，可直接安装
 ├── workflows/
+│   ├── recording/             # 手写课程试录与归档
 │   ├── codex/                 # 全局工作原则
 │   ├── presentations/         # 科研汇报与板书配图
 │   ├── writing/               # 中文写作、数学教材与审稿示例
@@ -82,6 +83,10 @@ prompt-engineering/
 - [`prompts/personal-website/02_codex_implementation_prompt.md`](prompts/personal-website/02_codex_implementation_prompt.md)：在既定视觉方向下完成工程实现和验收。
 - [`prompts/readingos/readingos-v0.1.zh-CN.md`](prompts/readingos/readingos-v0.1.zh-CN.md)：ReadingOS v0.1 中文开发提示词（需求任务书，应用尚未实施验收）。
 - [`prompts/readingos/readingos-v0.1.en.md`](prompts/readingos/readingos-v0.1.en.md)：对应的英文版本，包含参考项目、实现边界、验收和交付要求。
+
+## 课程录制
+
+[录前准备与样片审阅提示词](workflows/recording/README.md) · [单期制作记录表](workflows/recording/episode.md)（试用版）
 
 ## 安装 Skills
 
