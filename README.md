@@ -9,6 +9,7 @@ prompt-engineering/
 ├── skills/                    # 16 个 canonical skills，可直接安装
 ├── workflows/
 │   ├── codex/                 # 全局工作原则
+│   ├── presentations/         # 学术演示文稿制作与验收
 │   ├── writing/               # 中文写作、数学教材与审稿示例
 │   └── study-loop/            # Obsidian/Anki 模板、脚本与示例
 ├── prompts/
@@ -68,6 +69,10 @@ prompt-engineering/
 ## 中文写作与审稿
 
 [写作工作流](workflows/writing/README.md)提供可直接使用的任务说明、数学教材编辑规范和对照练习。个人样本留在本地，公开示例均为自拟。
+
+## 学术演示文稿
+
+[甲版制作规范](workflows/presentations/academic.md)包含组会样稿的排版参数、公式交付方法、数值表格与检查清单。
 
 ## 独立提示词
 
