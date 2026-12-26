@@ -1,0 +1,20 @@
+.teaching-b {
+  --paper: #FFFFFF;
+  --ink: #162631;
+  --secondary: #45556D;
+  --accent: #204DA1;
+  --selection: #E0EDFE;
+  font-family: "Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+.teaching-b .prompt { text-align: center; font-weight: 700; }
+.teaching-b .caption { color: var(--secondary); }
+.teaching-b .answer { color: var(--accent); font-weight: 700; }
+.teaching-b [aria-pressed="true"] {
+  color: var(--accent);
+  background: var(--selection);
+  outline: 3px solid var(--accent);
+}
+.teaching-b :focus-visible { outline: 3px dashed var(--ink); outline-offset: 5px; }
+.teaching-b svg { display: block; width: 100%; height: auto; }
