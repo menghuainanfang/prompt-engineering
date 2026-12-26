@@ -9,6 +9,7 @@ prompt-engineering/
 ├── skills/                    # 15 个 canonical skills，可直接安装
 ├── workflows/
 │   ├── codex/                 # 全局工作原则
+│   ├── writing/               # 中文写作、数学教材与审稿示例
 │   └── study-loop/            # Obsidian/Anki 模板、脚本与示例
 ├── prompts/
 │   ├── personal-website/      # 个人网站美术方向与实现提示词
@@ -62,6 +63,10 @@ prompt-engineering/
 当前默认采用 `chat-deferred`：日常教学在对话中进行，用户要求实时保存或阶段归档时才写入学习档案。旧版“每轮强制同步”的 hook 已停用。
 
 [`workflows/study-loop`](workflows/study-loop/) 提供 Obsidian 模板、Anki 候选示例和导出脚本。它引用 `skills/` 中的学习技能，不维护第二套副本。
+
+## 中文写作与审稿
+
+[写作工作流](workflows/writing/README.md)提供可直接使用的任务说明、数学教材编辑规范和对照练习。个人样本留在本地，公开示例均为自拟。
 
 ## 独立提示词
 
