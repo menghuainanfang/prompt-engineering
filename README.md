@@ -6,7 +6,7 @@
 
 ```text
 prompt-engineering/
-├── skills/                    # 15 个 canonical skills，可直接安装
+├── skills/                    # 16 个 canonical skills，可直接安装
 ├── workflows/
 │   ├── codex/                 # 全局工作原则
 │   ├── writing/               # 中文写作、数学教材与审稿示例
@@ -44,6 +44,7 @@ prompt-engineering/
 | `build-mcp` | 为明确的服务或本地能力开发和测试 MCP 服务 |
 | `design-web` | 设计、重塑和浏览器验收网页与交互应用 |
 | `design-creative` | 海报、生成艺术、循环动画和产品主题设计 |
+| [`write-zh`](skills/write-zh/SKILL.md) | 中文文体选择、数学教材与事实核对 |
 | `writing-deliverables` | 技术方案、决策文档、项目汇报和内部说明 |
 | `codex-with-chatgpt` | 由 ChatGPT 负责规划/评审，Codex 保持执行所有权 |
 
